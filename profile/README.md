@@ -1,12 +1,22 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kube-vm-project/docs/main/assets/icon/social-preview.png" alt="kube-vm" width="640">
+</p>
 
-<!--
+# kube-vm
 
-**Here are some ideas to get you started:**
+kube-vm is a lightweight KVM virtual machine runner for Linux, written in Go. It boots Linux kernels directly for fast start-up, and can be driven from a local runner, a daemon, the `kube-vmctl` CLI or an optional browser UI.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## Highlights
+
+- **Fast, direct boot** with full control over kernel, CPU, memory and boot arguments.
+- **Complete VM lifecycle**: pause, checkpoint, restore and cold-boot, with memory encryption at rest.
+- **Virtio devices** for console, block storage, networking and vsock.
+- **Flexible storage** with copy-on-write and growable disks, plus offline disk forensics.
+- **Image builds** that turn Docker images into bootable root disks.
+- **Agentic VMs** for running AI coding agents in isolated, audited sandboxes.
+
+## Get involved
+
+- 📖 Read the [documentation](https://github.com/kube-vm-project/docs)
+- 💻 Explore the [kube-vm source](https://github.com/kube-vm-project/kube-vm)
+- 🐛 Raise issues and contribute pull requests — contributions are always welcome!
