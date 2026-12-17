@@ -17,6 +17,6 @@ kube-vm is a lightweight KVM virtual machine runner for Linux, written in Go. It
 
 ## Get involved
 
-- 📖 Read the [documentation](https://github.com/kube-vm-project/docs)
-- 💻 Explore the [kube-vm source](https://github.com/kube-vm-project/kube-vm)
+- 📖 Read the [documentation](https://kube-vm-project.github.io/docs/))
+- 💻 Explore the [kube-vm source](https://github.com/kube-vm-project/kube-vm) - to be made public soon!
 - 🐛 Raise issues and contribute pull requests — contributions are always welcome!
